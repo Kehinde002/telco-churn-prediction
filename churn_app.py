@@ -5,6 +5,8 @@ import joblib
 import matplotlib.pyplot as plt
 import seaborn as sns
 from sklearn.ensemble import RandomForestClassifier
+import sklearn
+st.write("Scikit-learn version in Streamlit environment:", sklearn.__version__)
 
 # --- 1. CONFIGURATION AND ASSET LOADING ---
 
@@ -377,4 +379,5 @@ with tab2:
 
 
 st.divider()
+
 st.caption("Project by Kehinde Oluwabukola Ogunjobi - Final Deployment Complete.")
